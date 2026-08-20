@@ -1,0 +1,10 @@
+{
+  "name": "ios-flip-test",
+  "private": true,
+  "scripts": {
+    "install:dashboard": "npm ci --prefix humanoid-dashboard",
+    "dev": "npm run dev --prefix humanoid-dashboard -- --host 0.0.0.0 --port 5173",
+    "build": "npm run build --prefix humanoid-dashboard",
+    "preview": "npm run preview --prefix humanoid-dashboard -- --host 0.0.0.0 --port 4173"
+  }
+}

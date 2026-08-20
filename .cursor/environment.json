@@ -1,0 +1,16 @@
+{
+  "name": "Humanoid Robotics Dashboard",
+  "install": "cd humanoid-dashboard && npm ci",
+  "terminals": [
+    {
+      "name": "dashboard-dev",
+      "command": "cd humanoid-dashboard && npm run dev -- --host 0.0.0.0 --port 5173"
+    }
+  ],
+  "ports": [
+    {
+      "name": "Dashboard",
+      "port": 5173
+    }
+  ]
+}
