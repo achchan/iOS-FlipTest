@@ -11,13 +11,27 @@ Interactive dashboard monitoring the humanoid robotics market as of August 2026.
 
 ## Run locally
 
+From the repository root:
+
 ```bash
-cd humanoid-dashboard
+npm run install:dashboard
+npm run dev
+```
+
+Or from this directory:
+
+```bash
 npm install
 npm run dev
 ```
 
-Open http://localhost:5173
+Open **http://localhost:5173**
+
+### Troubleshooting
+
+- **"command not found" / empty page:** Run `npm install` first — dependencies are not committed as `node_modules`.
+- **Port in use:** Stop any existing Vite process, or run `npm run dev -- --port 5174`.
+- **Blank screen:** Check the browser console; run `npm run build` to surface TypeScript errors.
 
 ## Build
 
